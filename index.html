@@ -224,7 +224,7 @@
         </p>
         <br>
         <p>
-            In knowledge editing, FiNE-K identifies and fine-tunes neurons strongly correlated with specific knowledge (right upper side). In safety editing, FiNE-S employs a two-step process to suppress toxic outputs and refine safe responses (right lower side).
+            Overview of FiNE. FiNE is a unified neuron-level model editing framework that localizes concept-relevant neurons in the FFN layers of LLMs and updates only the corresponding neuron weights. In knowledge editing, FiNE-K identifies neurons associated with a specific factual association and edits them to update the target object while preserving unrelated knowledge. In safety editing, FiNE-S locates neurons that distinguish unsafe and safe responses, then performs a two-step edit to suppress harmful behavior and refine the model toward safe, coherent outputs. By sharing the same locate-then-edit formulation, FiNE supports both reliable knowledge updating and safety enhancement in a fine-grained and interpretable manner.
           </p>
       </div>
     </div>
